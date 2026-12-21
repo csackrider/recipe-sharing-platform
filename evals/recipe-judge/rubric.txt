@@ -1,0 +1,5 @@
+5 = Complete and followable: every ingredient has an amount, every ingredient used in the steps is listed, steps are clear and in order, time and difficulty are realistic.
+4 = Followable, with one small gap (for example, one missing amount or a slightly off cooking time).
+3 = You could probably make it, but there are real gaps: a missing ingredient, a vague step ("cook until done"), or a clearly wrong time or difficulty.
+2 = Hard to follow: several missing ingredients or amounts, or steps out of order or skipped.
+1 = Not a usable recipe: spam, nonsense, or the steps don't make the dish in the title.

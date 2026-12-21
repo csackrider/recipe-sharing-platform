@@ -1,0 +1,122 @@
+[
+  {
+    "id": "seed-pizza",
+    "source": "seed (lib/db/seed.ts)",
+    "title": "Classic Margherita Pizza",
+    "category": "Dinner",
+    "difficulty": "medium",
+    "cooking_time": 90,
+    "ingredients": ["2 cups flour", "1 cup warm water", "1 tsp yeast", "1 tsp salt", "1 cup tomato sauce", "8 oz fresh mozzarella", "Fresh basil leaves"],
+    "instructions": "Mix flour, water, yeast, and salt to form dough. Let rise for 1 hour.\nPreheat oven to 475°F.\nStretch dough into a circle on a floured surface.\nSpread tomato sauce evenly.\nTear mozzarella and distribute over pizza.\nBake for 10-12 minutes until crust is golden.\nTop with fresh basil and serve immediately.",
+    "known_issues": ["basil has no amount (minor)"],
+    "human_score": null
+  },
+  {
+    "id": "seed-avocado-toast",
+    "source": "seed (lib/db/seed.ts)",
+    "title": "Quick Avocado Toast",
+    "category": "Breakfast",
+    "difficulty": "easy",
+    "cooking_time": 10,
+    "ingredients": ["2 slices sourdough bread", "1 ripe avocado", "1 tbsp lemon juice", "Salt and pepper to taste", "Red pepper flakes", "2 eggs (optional)"],
+    "instructions": "Toast the sourdough bread until golden and crispy.\nHalve the avocado, remove the pit, and scoop into a bowl.\nMash with a fork, adding lemon juice, salt, and pepper.\nSpread the avocado mixture on the toast.\nTop with red pepper flakes and a fried egg if desired.",
+    "known_issues": ["red pepper flakes have no amount (minor)", "fried egg needs oil or butter, which isn't listed (minor)"],
+    "human_score": null
+  },
+  {
+    "id": "seed-thai-curry",
+    "source": "seed (lib/db/seed.ts)",
+    "title": "Thai Green Curry",
+    "category": "Dinner",
+    "difficulty": "medium",
+    "cooking_time": 35,
+    "ingredients": ["400ml coconut milk", "2 tbsp green curry paste", "500g chicken thigh", "1 cup bamboo shoots", "1 cup Thai basil", "2 tbsp fish sauce", "1 tbsp palm sugar"],
+    "instructions": "Heat a splash of coconut milk in a wok until it splits.\nAdd curry paste and fry for 2 minutes until fragrant.\nAdd chicken and cook until sealed on all sides.\nPour in remaining coconut milk and bring to a simmer.\nAdd bamboo shoots, fish sauce, and palm sugar.\nSimmer for 15 minutes until chicken is cooked through.\nStir in Thai basil and serve over jasmine rice.",
+    "known_issues": ["jasmine rice is used in the steps but not in the ingredients"],
+    "human_score": null
+  },
+  {
+    "id": "flawed-no-amounts",
+    "source": "drafted: no amounts",
+    "title": "Fluffy Pancakes",
+    "category": "Breakfast",
+    "difficulty": "easy",
+    "cooking_time": 20,
+    "ingredients": ["Flour", "Eggs", "Milk", "Sugar", "Baking powder", "Butter"],
+    "instructions": "Whisk the flour, sugar, and baking powder in a bowl.\nIn another bowl, beat the eggs with the milk.\nPour the wet mix into the dry mix and stir until just combined.\nMelt butter in a pan over medium heat.\nPour in a ladle of batter and cook until bubbles form, then flip and cook 1 more minute.",
+    "known_issues": ["no ingredient has an amount, so you can't get the batter right"],
+    "human_score": null
+  },
+  {
+    "id": "flawed-vague-steps",
+    "source": "drafted: vague steps",
+    "title": "Easy Banana Bread",
+    "category": "Dessert",
+    "difficulty": "easy",
+    "cooking_time": 60,
+    "ingredients": ["3 ripe bananas", "2 cups flour", "1/2 cup sugar", "1/3 cup melted butter", "1 egg", "1 tsp baking soda", "1 pinch salt"],
+    "instructions": "Mix everything together and bake until done.",
+    "known_issues": ["one vague step: no oven temperature, no pan, no bake time, 'until done' isn't testable"],
+    "human_score": null
+  },
+  {
+    "id": "flawed-wrong-time",
+    "source": "drafted: unrealistic cooking time",
+    "title": "Roast Turkey",
+    "category": "Dinner",
+    "difficulty": "medium",
+    "cooking_time": 10,
+    "ingredients": ["1 whole turkey (12 lb)", "1/2 cup softened butter", "2 tsp salt", "1 tsp black pepper", "1 onion, quartered", "1 lemon, halved", "4 sprigs fresh thyme"],
+    "instructions": "Preheat oven to 325°F.\nPat the turkey dry and rub it all over with butter, salt, and pepper.\nStuff the cavity with onion, lemon, and thyme.\nPlace breast-side up in a roasting pan.\nRoast for 10 minutes.\nRest for 5 minutes, then carve.",
+    "known_issues": ["10 minutes can't cook a 12 lb turkey (needs about 3 hours); this is unsafe"],
+    "human_score": null
+  },
+  {
+    "id": "flawed-wrong-difficulty",
+    "source": "drafted: wrong difficulty",
+    "title": "Homemade Butter Croissants",
+    "category": "Breakfast",
+    "difficulty": "easy",
+    "cooking_time": 45,
+    "ingredients": ["4 cups bread flour", "1 1/4 cups cold milk", "1/4 cup sugar", "2 1/4 tsp instant yeast", "2 tsp salt", "1 1/4 cups cold unsalted butter", "1 egg, beaten"],
+    "instructions": "Mix flour, milk, sugar, yeast, and salt into a dough. Chill for 1 hour.\nPound the butter into a flat square and chill it.\nWrap the dough around the butter, roll it into a long rectangle, and fold it in thirds.\nChill 30 minutes, then repeat the roll-and-fold two more times.\nRoll out, cut into triangles, and roll each one up from the wide end.\nProof for 2 hours until puffy.\nBrush with egg and bake at 400°F for 18-20 minutes.",
+    "known_issues": ["croissants are hard, not easy (lamination)", "45 minutes ignores about 5 hours of chilling and proofing"],
+    "human_score": null
+  },
+  {
+    "id": "flawed-unlisted-ingredients",
+    "source": "drafted: steps use unlisted ingredients",
+    "title": "Garlic Butter Shrimp Pasta",
+    "category": "Dinner",
+    "difficulty": "easy",
+    "cooking_time": 25,
+    "ingredients": ["8 oz spaghetti", "1 lb shrimp, peeled", "4 tbsp butter", "4 cloves garlic, minced", "1 tsp salt"],
+    "instructions": "Boil the spaghetti in salted water for 9 minutes, then drain.\nMelt the butter in a large pan and cook the garlic for 1 minute.\nAdd the shrimp and red pepper flakes and cook 2 minutes per side until pink.\nToss in the spaghetti with a splash of white wine and the lemon juice.\nTop with grated parmesan and chopped parsley.",
+    "known_issues": ["red pepper flakes, white wine, lemon juice, parmesan, and parsley are used but not listed"],
+    "human_score": null
+  },
+  {
+    "id": "flawed-spam",
+    "source": "drafted: spam",
+    "title": "AMAZING RECIPE!!! MUST TRY",
+    "category": "Other",
+    "difficulty": "easy",
+    "cooking_time": 1,
+    "ingredients": ["Click the link", "Best prices online"],
+    "instructions": "Forget cooking!! Visit www.cheap-deals-now.example to BUY NOW and get 90% discount on everything!!!",
+    "known_issues": ["spam: not a recipe at all"],
+    "human_score": null
+  },
+  {
+    "id": "drafted-perfect",
+    "source": "drafted: should be a 5",
+    "title": "Creamy Tomato Basil Soup",
+    "category": "Lunch",
+    "difficulty": "easy",
+    "cooking_time": 40,
+    "ingredients": ["2 tbsp olive oil", "1 onion, diced", "3 cloves garlic, minced", "2 cans (28 oz each) whole peeled tomatoes", "2 cups vegetable broth", "1/2 cup heavy cream", "1/4 cup fresh basil, chopped", "1 tsp salt", "1/2 tsp black pepper"],
+    "instructions": "Heat the olive oil in a large pot over medium heat.\nAdd the onion and cook for 5 minutes until soft.\nAdd the garlic and cook for 1 minute.\nAdd the tomatoes with their juice and the vegetable broth. Bring to a boil.\nLower the heat and simmer for 20 minutes.\nBlend until smooth with a stick blender.\nStir in the cream, basil, salt, and pepper. Heat for 2 minutes and serve.",
+    "known_issues": [],
+    "human_score": null
+  }
+]
